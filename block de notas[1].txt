@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Rincón Bonito</title>
+
+    <style>
+        .container {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .logo {
+            width: 200px;      /* Tamaño igual al texto */
+            height: auto;
+        }
+
+        h1 {
+            font-size: 40px;   /* Tamaño similar al logo */
+            color: #d4af37;    /* Amarillo doradito */
+            margin-top: 10px;
+            font-family: "Georgia", serif;
+        }
+    </style>
+
+</head>
+<body>
+
+<div class="container">
+    <img src="/mnt/data/67A7CE24-FBD2-4C3B-B74D-542B373400BB.jpeg" alt="Logo Rincón Bonito" class="logo">
+    <h1>Rincón Bonito</h1>
+</div>
+
+<p style="text-align:center; max-width:600px; margin:auto;">
+    Contamos con perfumes importados, hermosos accesorios para el cabello y cremas capilares de excelente calidad.
+    También levantamos pedidos de comidas dulces.
+</p>
+
+</body>
+</html>
